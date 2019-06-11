@@ -49,7 +49,7 @@ La propuesta entregada en kaggle ha obtenido una puntuación de 0.80382
 
 https://www.kaggle.com/lisardogayan
 
-![[(https://drive.google.com/open?id=1goLBwZ-yyOnEqPIUw2x2N3Ggu964qm60)]]
+![Titanic](https://drive.google.com/open?id=1goLBwZ-yyOnEqPIUw2x2N3Ggu964qm60)
 
 
  
